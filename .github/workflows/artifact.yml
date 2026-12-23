@@ -31,7 +31,7 @@ jobs:
         path: /artifacts
 
     - name: move the file to another path
-      run: cp hello.txt ./artifacts.
+      run: cp hello.txt ./artifacts/
 
     - name: Display content of the text file
       run: cat ./artifacts/hello.txt
