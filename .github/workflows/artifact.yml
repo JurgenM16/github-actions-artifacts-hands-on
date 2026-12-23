@@ -26,6 +26,11 @@ jobs:
 
     steps:
     - name: Download text file
+      uses: action/download-artifact@v3
+      with: 
+        name: hello-artifact
+
+    - name: move the file to another path
       run: cp hello.txt ./artifacts
 
     - name: Display content of the text file
