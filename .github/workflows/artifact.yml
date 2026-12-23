@@ -22,7 +22,7 @@ jobs:
   download:
     needs: build
     runs-on: ubuntu-latest
-    uses: actions/checkout@v4
+
 
     steps:
     - name: Download text file
